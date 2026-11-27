@@ -1,6 +1,5 @@
 # health-aggregator
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/Trysac/u043-health-aggregator.svg)](https://pkg.go.dev/github.com/Trysac/u043-health-aggregator)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u043-health-aggregator/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u043-health-aggregator/actions/workflows/ci.yml)
 
