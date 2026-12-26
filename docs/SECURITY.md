@@ -12,7 +12,7 @@ Defended:
 - **Hung checks**: each check has its own timeout, so a blocked check cannot block the whole report. Its result is reported down at the timeout.
 - **Panics in checks**: recovered and reported as `panic: <value>`; the aggregator keeps working.
 - **Repeated invocation**: at most one invocation per check is in flight at a time.
-- **Supply chain**: standard library only, `go.sum` verification, `govulncheck` in the local gates, Dependabot weekly updates, actions pinned by commit SHA, minimal workflow permissions.
+- **Supply chain**: standard library only, `go.sum` verification, `govulncheck` in the local gates, actions pinned by commit SHA, minimal workflow permissions.
 - **Leaked secrets**: `gitleaks` runs in the local gates and in CI; `.env` files are git-ignored.
 
 Not defended:
